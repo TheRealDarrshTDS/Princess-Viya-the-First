@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4);
+    overflow-x:hidden;
+    overflow-y:auto;
+    padding:40px 20px;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+    animation:fade 1s ease;
+    position:relative;
+    z-index:2;
+    margin:40px 0;
+}
+
+
+h1{
+    font-size:55px;
+    color:#ff4d6d;
+    font-family:'Dancing Script',cursive;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:20px;
+    color:#555;
+    line-height:1.8;
+}
+
+button{
+    margin-top:35px;
+    padding:15px 35px;
+    border:none;
+    background:#ff4d6d;
+    color:white;
+    font-size:18px;
+    border-radius:50px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#ff2d55;
+}
+
+.hidden{
+    display:none;
+    margin-top:30px;
+    animation:fade 1s;
+}
+
+#love{
+    font-size:26px;
+    color:#ff2d55;
+    font-weight:bold;
+}
+
+.heart{
+    position:absolute;
+    color:#ff4d6d;
+    animation:float 10s linear infinite;
+    opacity:.6;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-120px);
+    }
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>I'm Sorry ❤️</h1>
+
+<p>
+
+Hi Princess,
+
+<br><br>
+
+If you are wondering what this is, 
+I was preparing something to give for our one month.
+Circumstances have changed however and I got a better idea for the one month.
+
+<br><br>
+
+Im really sorry princess. I know I messed up tons with so many stuff.
+Especially the most recent one that I really did screw up bad. 
+I know its tough to accept the apology so Im gonna tell you what went through my head when I first did match with u.
+
+<br><br>
+
+When I first liked you, the scenario was I was on leo after a long time. I hadn't used the bot ever since my ex.
+I came across you and smt w ur eyes had me thinking of Shadow. Like the eyes that's always pure and happy. So I liked you.
+After texting you, I realised that ur actually such a sweet soul. Talking to me as if u had known me for so long and we clicked like that. 
+Like I said, I fall too easily. To be honest, it was the right choice with u because now we are dating I been wishing we met way earlier.
+I didn't think you would accept but u did and now I legit can't ever think what life is without you.
+I genuinely love you so much kaya. Putting it into words is tough because I can't comprehend how much I love you and its hard to think of so.
+Everything that has happened till now, it has been my fault. Even when u said it is ur fault, it technically was mine cuz yea I did screw up. 
+But thats okay because I love you endlesssly and I never will want anything more than that. Ur all I need forever and ever.
+The button holds a message soo go ahead and click it.
+
+</p>
+
+<button onclick="showMessage()">
+Click Here ❤️
+</button>
+
+<div id="message" class="hidden">
+<p id="love">
+
+    Nothing in this world can explain how I feel about you.
+
+    I love you so much my lil kaya. And I want my future with you forever.
+
+❤️ Forever Yours ❤️
+
+</p>
+</div>
+
+</div>
+
+<script>
+
+function showMessage(){
+    document.getElementById("message").style.display="block";
+}
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.innerHTML="❤";
+
+    heart.className="heart";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(20+Math.random()*30)+"px";
+
+    heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
